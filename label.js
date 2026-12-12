@@ -12,8 +12,8 @@ window.HedeyaLabel = (() => {
     </defs>
     <g style="${F}">
       <rect width="259" height="275" fill="url(#${id}g)"/>
-      ${rib.map(([x, y, w, r]) => `<image href="img/ribbon-white.png" x="${x}" y="${y}" width="${w}" height="${w * .58}" opacity=".28" transform="rotate(${r} ${x + w / 2} ${y + w * .29})"/>`).join('')}
-      <image href="img/logo-badge.png" x="88" y="10" width="83" height="64"/>
+      ${rib.map(([x, y, w, r]) => `<image href="ribbon-white.png" x="${x}" y="${y}" width="${w}" height="${w * .58}" opacity=".28" transform="rotate(${r} ${x + w / 2} ${y + w * .29})"/>`).join('')}
+      <image href="logo-badge.png" x="88" y="10" width="83" height="64"/>
       <text x="129.5" y="88" text-anchor="middle" font-size="8.6" font-weight="800" fill="#A91526">لست البيت المصرية</text>
       <path d="M42 104 V262 H217 V104" fill="url(#${id}o)"/>
       <rect x="64" y="108" width="131" height="116" fill="#FBF6EC"/>
@@ -24,8 +24,8 @@ window.HedeyaLabel = (() => {
       <text x="129.5" y="172" text-anchor="middle" font-size="6.2" font-weight="700" letter-spacing="1.1" fill="#333" direction="ltr">FRYING &amp; COOKING OIL</text>
       <path d="M84 177 H175 L171 182.5 L175 188 H84 L88 182.5 Z" fill="#A91526"/>
       <text x="129.5" y="185.2" text-anchor="middle" font-size="6" font-weight="700" fill="#FBF6EC">غني بفيتامينات أ و د</text>
-      <g clip-path="url(#${id}c)"><circle cx="129.5" cy="226" r="31" fill="#fff"/><image href="img/ph/oil-circle.jpg" x="102.5" y="199" width="54" height="54" clip-path="url(#${id}k)"/></g>
-      <image href="img/ribbon-red.png" x="103" y="87" width="53" height="30.7"/>
+      <g clip-path="url(#${id}c)"><circle cx="129.5" cy="226" r="31" fill="#fff"/><image href="oil-circle.jpg" x="102.5" y="199" width="54" height="54" clip-path="url(#${id}k)"/></g>
+      <image href="ribbon-red.png" x="103" y="87" width="53" height="30.7"/>
       <g transform="translate(72,244)"><circle r="13" fill="#A91526"/><circle r="10.6" fill="none" stroke="#EDB04A" stroke-width=".7" stroke-dasharray="1.3 1.3"/>
         <text y="-1" text-anchor="middle" font-size="5.4" font-weight="800" fill="#FBF6EC">جودة</text><text y="5.6" text-anchor="middle" font-size="5.4" font-weight="800" fill="#FBF6EC">عالية</text></g>
       <rect x="108" y="254" width="43" height="17" rx="5" fill="#A91526"/>
