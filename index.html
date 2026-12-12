@@ -80,8 +80,8 @@ section{position:relative}
 .prod::after{content:"";position:absolute;left:8%;right:8%;bottom:-6px;height:12px;border-radius:50%;background:radial-gradient(#2a1a0a40,transparent 70%);z-index:-1}
 .prod.fr{z-index:5}
 .s3 .prod{opacity:1;transform:translateX(calc(var(--x) * var(--bh) - 50%))}
-.badge{position:absolute;z-index:6;left:50%;bottom:calc(100% - var(--floor) + var(--bh)*.62);transform:translateX(calc(-50% - var(--shift,0px) - var(--bh)*.27)) rotate(-8deg) scale(.6);width:clamp(96px,22vw,128px);aspect-ratio:1;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font:900 clamp(15px,3.4vw,18px)/1.3 Cairo;text-align:center;box-shadow:0 12px 24px #a9152640;opacity:0;transition:opacity .4s,transform .5s cubic-bezier(.2,.9,.3,1.4)}
-.s2 .badge{opacity:1;transform:translateX(calc(-50% - var(--shift,0px) - var(--bh)*.27)) rotate(-8deg) scale(1)}
+.badge{position:absolute;z-index:6;left:50%;bottom:calc(100% - var(--floor) + var(--bh)*.62);transform:translateX(calc(-50% - var(--shift,0px) - var(--bh)*var(--bx,.27))) rotate(-8deg) scale(.6);width:clamp(96px,22vw,128px);aspect-ratio:1;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font:900 clamp(15px,3.4vw,18px)/1.3 Cairo;text-align:center;box-shadow:0 12px 24px #a9152640;opacity:0;transition:opacity .4s,transform .5s cubic-bezier(.2,.9,.3,1.4)}
+.s2 .badge{opacity:1;transform:translateX(calc(-50% - var(--shift,0px) - var(--bh)*var(--bx,.27))) rotate(-8deg) scale(1)}
 .dots{position:absolute;z-index:8;bottom:14px;left:50%;transform:translateX(-50%);display:flex;gap:6px}
 .dots b{width:20px;height:3px;border-radius:2px;background:#00000022;transition:background .3s}.dots b.on{background:var(--red)}
 @media(min-width:900px){
@@ -272,6 +272,7 @@ section{position:relative}
 
 /* ===== mobile layout pass (round 6): one 20px grid, centred section intros, start-aligned card content ===== */
 @media(max-width:899px){
+ .badge{--bx:.30;width:clamp(112px,30vw,124px);padding:12px;box-sizing:border-box;font-size:clamp(13px,3.5vw,15px);line-height:1.25}
  .sec{padding:64px 0}
  h2{font-size:clamp(30px,8.4vw,40px);text-wrap:balance}
  .sub,.lead{text-wrap:pretty}
